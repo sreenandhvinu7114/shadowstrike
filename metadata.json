@@ -1,0 +1,6 @@
+{
+  "name": "Operation Shadow Strike",
+  "description": "A complete 3D tactical First-Person Shooter featuring 5 combat biomes, day and night operations, 8 weapons, intelligent AI, 10 campaign missions, and 5 game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
